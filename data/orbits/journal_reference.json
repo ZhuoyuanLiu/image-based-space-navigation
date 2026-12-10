@@ -1,0 +1,17 @@
+{
+  "A": {
+    "journal_period_hours": 22.15835948777778,
+    "journal_semimajor_axis_km": 1527500.033378601,
+    "journal_eccentricity": 0.001139
+  },
+  "B": {
+    "journal_period_hours": 31.123439470833333,
+    "journal_semimajor_axis_km": 1915781.676769257,
+    "journal_eccentricity": 0.013332
+  },
+  "C": {
+    "journal_period_hours": 55.17071816666667,
+    "journal_semimajor_axis_km": 2806039.094924927,
+    "journal_eccentricity": 0.012398
+  }
+}
