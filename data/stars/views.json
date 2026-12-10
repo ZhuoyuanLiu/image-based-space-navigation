@@ -1,0 +1,119 @@
+[
+  {
+    "view_id": "V01",
+    "system": "HIP 63835",
+    "xyz": [
+      225.9,
+      4.9,
+      157.6
+    ]
+  },
+  {
+    "view_id": "V02",
+    "system": "Wregoe WQ-W b56-9",
+    "xyz": [
+      223.4,
+      3.3,
+      158.3
+    ]
+  },
+  {
+    "view_id": "V03",
+    "system": "Wregoe XC-Z c27-25",
+    "xyz": [
+      229.2,
+      7.9,
+      155.6
+    ]
+  },
+  {
+    "view_id": "V04",
+    "system": "Wregoe LO-Z d13-77",
+    "xyz": [
+      225.1,
+      11.1,
+      158.4
+    ]
+  },
+  {
+    "view_id": "V05",
+    "system": "HIP 64184",
+    "xyz": [
+      226.7,
+      10.7,
+      161.9
+    ]
+  },
+  {
+    "view_id": "V06",
+    "system": "Wregoe XC-Z c27-10",
+    "xyz": [
+      229.4,
+      4.9,
+      161.8
+    ]
+  },
+  {
+    "view_id": "V07",
+    "system": "Wregoe WQ-W b56-8",
+    "xyz": [
+      225.1,
+      4.9,
+      163.9
+    ]
+  },
+  {
+    "view_id": "V08",
+    "system": "Wregoe XC-Z c27-38",
+    "xyz": [
+      222.0,
+      9.5,
+      164.6
+    ]
+  },
+  {
+    "view_id": "V09",
+    "system": "Wregoe WQ-W b56-10",
+    "xyz": [
+      222.7,
+      -1.8,
+      161.1
+    ]
+  },
+  {
+    "view_id": "V10",
+    "system": "Wregoe SK-Y b55-8",
+    "xyz": [
+      225.0,
+      -2.0,
+      154.9
+    ]
+  },
+  {
+    "view_id": "V11",
+    "system": "Wregoe XC-Z c27-11",
+    "xyz": [
+      232.3,
+      -1.2,
+      155.9
+    ]
+  },
+  {
+    "view_id": "V12",
+    "system": "Wregoe XC-Z c27-33",
+    "xyz": [
+      225.1,
+      8.4,
+      150.0
+    ]
+  },
+  {
+    "view_id": "V13",
+    "system": "Wregoe WQ-W b56-9",
+    "xyz": [
+      223.5,
+      3.3,
+      158.3
+    ]
+  }
+]
